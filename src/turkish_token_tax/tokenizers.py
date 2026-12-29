@@ -30,6 +30,10 @@ HUGGING_FACE = {
 
 NAMES = [*TIKTOKEN, *HUGGING_FACE]
 
+# These prepend a space to the input themselves. Counting " word" would then add
+# an empty extra token, so the leading space is removed first.
+ADDS_OWN_SPACE = {"Turkcell"}
+
 
 def tiktoken_counter(encoding: str) -> Callable[[str], int]:
     enc = tiktoken.get_encoding(encoding)
@@ -46,4 +50,7 @@ def load_counter(name: str) -> Callable[[str], int]:
     """Return the token-counting function for a tokenizer in NAMES."""
     if name in TIKTOKEN:
         return tiktoken_counter(TIKTOKEN[name])
-    return hf_counter(HUGGING_FACE[name])
+    count_tokens = hf_counter(HUGGING_FACE[name])
+    if name in ADDS_OWN_SPACE:
+        return lambda text: count_tokens(text.removeprefix(" "))
+    return count_tokens
