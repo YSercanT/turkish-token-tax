@@ -19,4 +19,9 @@ def split_rate(words: list[str], count_tokens , min_pieces: int = 3) -> float:
     for word in words:
         if count_tokens(" " + word) >= min_pieces:    
             n_split += 1
-    return n_split / len(words)                    
+    return n_split / len(words)
+
+
+def tokens_per_char(n_tokens: int, n_chars: int) -> float:
+    """Average number of tokens per character."""
+    return n_tokens / n_chars

@@ -1,6 +1,6 @@
 import pytest
 
-from turkish_token_tax.metrics import clean_words, fertility, split_rate
+from turkish_token_tax.metrics import clean_words, fertility, split_rate, tokens_per_char
 
 
 def test_clean_words_strips_punctuation_and_drops_empty():
@@ -38,3 +38,8 @@ def test_split_rate_counts_words_with_three_or_more_pieces():
 
 def test_split_rate_threshold_can_change():
     assert split_rate(["a", "bb", "ccc", "dddd"], fake_counter, min_pieces=2) == 0.75
+
+
+def test_tokens_per_char():
+    # evlerimizden: 12 characters, 4 tokens
+    assert tokens_per_char(4, len("evlerimizden")) == pytest.approx(1 / 3)
