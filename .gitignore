@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Downloaded data and model caches (reproducible, don't commit)
+data/raw/
+.cache/
+
+# Env / editor
+.env
+.vscode/
+.idea/
+
+# Web demo (step 7)
+web/node_modules/
+web/dist/
