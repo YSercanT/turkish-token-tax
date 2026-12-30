@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Turkish Token Tax</title>
+    <meta name="description" content="See how AI models split Turkish and English text into tokens." />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main>
+      <h1>Turkish Token Tax</h1>
+      <p>Write something in Turkish, English or both, and choose a model to see the tokens it reads.</p>
+      <label for="text">Your text</label>
+      <textarea id="text" rows="3" maxlength="5000" spellcheck="false"></textarea>
+      <div class="examples" id="examples"><span>Examples:</span></div>
+      <div id="slots"></div>
+      <button id="add" class="link" type="button" hidden>Add a second model</button>
+      <p class="foot">
+        Your text stays in this browser. Each tokenizer is downloaded once, when you choose it.
+        <a href="https://github.com/YsercanT/turkish-token-tax">Code and measurements</a>
+      </p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
