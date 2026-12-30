@@ -1,0 +1,256 @@
+{
+  "dataset": "FLORES-200 devtest",
+  "sentence_pairs": 1012,
+  "tokenizers": [
+    {
+      "tokenizer": "TURNA",
+      "group": "Turkish-only",
+      "vocab_size": 32100,
+      "tr_tokens": 27117,
+      "en_tokens": 47953,
+      "token_ratio": 0.5654912101432653,
+      "distinct_tokens_tr": 7888,
+      "distinct_tokens_en": 2641,
+      "fertility_tr": 1.5405635723213271,
+      "fertility_en": 2.19093525837255,
+      "split_rate_tr": 0.0798772866719691,
+      "split_rate_en": 0.3275460318910769,
+      "tokens_per_char_tr": 0.1997157124129093,
+      "tokens_per_char_en": 0.3633738993377082
+    },
+    {
+      "tokenizer": "BERTurk",
+      "group": "Turkish-only",
+      "vocab_size": 32000,
+      "tr_tokens": 27499,
+      "en_tokens": 47336,
+      "token_ratio": 0.5809320601656245,
+      "distinct_tokens_tr": 8168,
+      "distinct_tokens_en": 2920,
+      "fertility_tr": 1.5622656516304965,
+      "fertility_en": 2.162745008452506,
+      "split_rate_tr": 0.08942165662992842,
+      "split_rate_en": 0.3035591903869877,
+      "tokens_per_char_tr": 0.20252912843023171,
+      "tokens_per_char_en": 0.3586984526317385
+    },
+    {
+      "tokenizer": "Turkcell",
+      "group": "Turkish-aware",
+      "vocab_size": 48353,
+      "tr_tokens": 31904,
+      "en_tokens": 30896,
+      "token_ratio": 1.0326255825996893,
+      "distinct_tokens_tr": 7559,
+      "distinct_tokens_en": 6339,
+      "fertility_tr": 1.8125213043972277,
+      "fertility_en": 1.4116142002101704,
+      "split_rate_tr": 0.17804794909669355,
+      "split_rate_en": 0.0850276419792571,
+      "tokens_per_char_tr": 0.23497179219019282,
+      "tokens_per_char_en": 0.23412090993134596
+    },
+    {
+      "tokenizer": "XLM-R",
+      "group": "Turkish-aware",
+      "vocab_size": 250002,
+      "tr_tokens": 31862,
+      "en_tokens": 30661,
+      "token_ratio": 1.0391702814650534,
+      "distinct_tokens_tr": 6065,
+      "distinct_tokens_en": 5991,
+      "fertility_tr": 1.8101352119077379,
+      "fertility_en": 1.4008772330607209,
+      "split_rate_tr": 0.15617543460970346,
+      "split_rate_en": 0.05427879563211038,
+      "tokens_per_char_tr": 0.23466246372755528,
+      "tokens_per_char_en": 0.23234014821999607
+    },
+    {
+      "tokenizer": "Gemma 3",
+      "group": "Multilingual LLMs",
+      "vocab_size": 262145,
+      "tr_tokens": 37159,
+      "en_tokens": 27114,
+      "token_ratio": 1.3704728184701631,
+      "distinct_tokens_tr": 5499,
+      "distinct_tokens_en": 6693,
+      "fertility_tr": 2.1110669242131577,
+      "fertility_en": 1.2388175629369031,
+      "split_rate_tr": 0.2612203158731962,
+      "split_rate_en": 0.03376433499337506,
+      "tokens_per_char_tr": 0.2736746748368661,
+      "tokens_per_char_en": 0.20546201294272767
+    },
+    {
+      "tokenizer": "Llama 3.1",
+      "group": "Multilingual LLMs",
+      "vocab_size": 128256,
+      "tr_tokens": 38112,
+      "en_tokens": 27171,
+      "token_ratio": 1.4026719664348017,
+      "distinct_tokens_tr": 5336,
+      "distinct_tokens_en": 6915,
+      "fertility_tr": 2.165208499034201,
+      "fertility_en": 1.2414218485859185,
+      "split_rate_tr": 0.2795705033518918,
+      "split_rate_en": 0.026316991821629276,
+      "tokens_per_char_tr": 0.28069348495337976,
+      "tokens_per_char_en": 0.20589394237909764
+    },
+    {
+      "tokenizer": "GPT-4o",
+      "group": "Multilingual LLMs",
+      "vocab_size": 200019,
+      "tr_tokens": 38458,
+      "en_tokens": 26873,
+      "token_ratio": 1.4311018494399583,
+      "distinct_tokens_tr": 5134,
+      "distinct_tokens_en": 6967,
+      "fertility_tr": 2.1848653562095217,
+      "fertility_en": 1.2278064604559784,
+      "split_rate_tr": 0.2900238609248949,
+      "split_rate_en": 0.023392881619226025,
+      "tokens_per_char_tr": 0.28324176228844145,
+      "tokens_per_char_en": 0.20363578497491777
+    },
+    {
+      "tokenizer": "Mistral Nemo",
+      "group": "Multilingual LLMs",
+      "vocab_size": 131072,
+      "tr_tokens": 41510,
+      "en_tokens": 27827,
+      "token_ratio": 1.4917166780465017,
+      "distinct_tokens_tr": 4366,
+      "distinct_tokens_en": 6838,
+      "fertility_tr": 2.358254743779116,
+      "fertility_en": 1.2713939781605519,
+      "split_rate_tr": 0.34825588001363483,
+      "split_rate_en": 0.031845387673047926,
+      "tokens_per_char_tr": 0.30571963057343604,
+      "tokens_per_char_en": 0.21086491975205734
+    },
+    {
+      "tokenizer": "Qwen 3",
+      "group": "English- or Chinese-focused",
+      "vocab_size": 151669,
+      "tr_tokens": 44863,
+      "en_tokens": 27621,
+      "token_ratio": 1.6242351833749684,
+      "distinct_tokens_tr": 4206,
+      "distinct_tokens_en": 6815,
+      "fertility_tr": 2.548744460856721,
+      "fertility_en": 1.2619819984465666,
+      "split_rate_tr": 0.40955573230314735,
+      "split_rate_en": 0.030931603234796913,
+      "tokens_per_char_tr": 0.3304143528406664,
+      "tokens_per_char_en": 0.20930391161359743
+    },
+    {
+      "tokenizer": "GPT-4",
+      "group": "English- or Chinese-focused",
+      "vocab_size": 100277,
+      "tr_tokens": 52222,
+      "en_tokens": 27182,
+      "token_ratio": 1.921197851519388,
+      "distinct_tokens_tr": 3485,
+      "distinct_tokens_en": 6914,
+      "fertility_tr": 2.9668219520509034,
+      "fertility_en": 1.2419244300269567,
+      "split_rate_tr": 0.5399386433359845,
+      "split_rate_en": 0.02654543793119203,
+      "tokens_per_char_tr": 0.38461311847280116,
+      "tokens_per_char_en": 0.20597729718260765
+    },
+    {
+      "tokenizer": "Phi-4",
+      "group": "English- or Chinese-focused",
+      "vocab_size": 100352,
+      "tr_tokens": 52222,
+      "en_tokens": 27182,
+      "token_ratio": 1.921197851519388,
+      "distinct_tokens_tr": 3485,
+      "distinct_tokens_en": 6914,
+      "fertility_tr": 2.9668219520509034,
+      "fertility_en": 1.2419244300269567,
+      "split_rate_tr": 0.5399386433359845,
+      "split_rate_en": 0.02654543793119203,
+      "tokens_per_char_tr": 0.38461311847280116,
+      "tokens_per_char_en": 0.20597729718260765
+    },
+    {
+      "tokenizer": "DeepSeek V3",
+      "group": "English- or Chinese-focused",
+      "vocab_size": 128815,
+      "tr_tokens": 55184,
+      "en_tokens": 27041,
+      "token_ratio": 2.04075293073481,
+      "distinct_tokens_tr": 3580,
+      "distinct_tokens_en": 6901,
+      "fertility_tr": 3.135098284285877,
+      "fertility_en": 1.235482249737287,
+      "split_rate_tr": 0.5806726508351324,
+      "split_rate_en": 0.02576872115867867,
+      "tokens_per_char_tr": 0.40642814005214395,
+      "tokens_per_char_en": 0.20490884015579772
+    },
+    {
+      "tokenizer": "Mistral 7B",
+      "group": "English- or Chinese-focused",
+      "vocab_size": 32768,
+      "tr_tokens": 66511,
+      "en_tokens": 29997,
+      "token_ratio": 2.2172550588392173,
+      "distinct_tokens_tr": 2618,
+      "distinct_tokens_en": 6343,
+      "fertility_tr": 3.778604704010908,
+      "fertility_en": 1.3705395897107873,
+      "split_rate_tr": 0.7011703215543689,
+      "split_rate_en": 0.06510714122538493,
+      "tokens_per_char_tr": 0.4898510804401302,
+      "tokens_per_char_en": 0.22730854917175636
+    }
+  ],
+  "spearman_vs_tr_tokens": {
+    "vocab_size": 0.08528206142151314,
+    "distinct_tokens_tr": -0.9724517906336089
+  },
+  "split_rate_by_word_length": {
+    "bins": [
+      "1–5",
+      "6–8",
+      "9–11",
+      "12+"
+    ],
+    "pairs": {
+      "TURNA / T5": {
+        "tr": [
+          0.011595417714445376,
+          0.09109518935516889,
+          0.14319738017267045,
+          0.2518397383483238
+        ],
+        "en": [
+          0.015286171347316033,
+          0.09644576082932248,
+          0.1746268656716418,
+          0.34146341463414637
+        ]
+      },
+      "BERTurk / BERT": {
+        "tr": [
+          0.012293936853869796,
+          0.09245991129307404,
+          0.1655254540041679,
+          0.3172526573998365
+        ],
+        "en": [
+          0.009882687522218271,
+          0.07645316549426139,
+          0.15024875621890546,
+          0.33170731707317075
+        ]
+      }
+    }
+  }
+}
